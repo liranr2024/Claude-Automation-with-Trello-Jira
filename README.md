@@ -4,9 +4,9 @@ End-to-end workflow automation demos using **Claude** with **MCP (Model Context 
 
 ## What This Project Demonstrates
 
-Modern engineering teams juggle multiple tools — issue trackers, code repositories, project boards. Switching between them and manually syncing information costs real time. This project shows how Claude, connected via MCP, can act as a unified interface that reads from and writes to all of them through natural language.
+Modern engineering teams juggle multiple tools - issue trackers, code repositories, project boards. Switching between them and manually syncing information costs real time. This project shows how Claude, connected via MCP, can act as a unified interface that reads from and writes to all of them through natural language.
 
-Instead of clicking through Jira to create a task, then opening GitHub to file an issue, then going back to update statuses — you describe what needs to happen, and Claude orchestrates it across the tools.
+Instead of clicking through Jira to create a task, then opening GitHub to file an issue, then going back to update statuses - you describe what needs to happen, and Claude orchestrates it across the tools.
 
 ## Architecture
 
@@ -31,16 +31,16 @@ Instead of clicking through Jira to create a task, then opening GitHub to file a
 
 **Why two connection methods?**
 - **Atlassian (Jira/Trello):** Connected via [Composio](https://composio.dev) as a custom MCP server. Composio handles OAuth and exposes a clean tool interface, avoiding the need to provision a full Atlassian site for the official MCP endpoint.
-- **GitHub:** Connected via Anthropic's official GitHub connector — no custom setup required.
+- **GitHub:** Connected via Anthropic's official GitHub connector - no custom setup required.
 
 ## Security & Privacy by Design
 
 This demo was built with a deliberate "sterile environment" approach:
 
-- **Dedicated accounts** — separate email and accounts for each tool, isolated from any personal or production data
-- **Empty workspaces** — Jira project, Trello board, and GitHub repo are all purpose-built for this demo
-- **Minimal scope** — GitHub access is restricted to this single repository (`Only select repositories`)
-- **OAuth-based** — no credentials stored; access can be revoked at any time from each provider
+- **Dedicated accounts** - separate email and accounts for each tool, isolated from any personal or production data
+- **Empty workspaces** - Jira project, Trello board, and GitHub repo are all purpose-built for this demo
+- **Minimal scope** - GitHub access is restricted to this single repository (`Only select repositories`)
+- **OAuth-based** - no credentials stored; access can be revoked at any time from each provider
 
 The result: Claude has exactly the access it needs to demonstrate automation, and nothing more.
 
@@ -80,4 +80,4 @@ _(to be added)_
 
 ---
 
-Built by [Liran Raphael](https://github.com/liranraphael) — open to roles in automation, AI integration, and developer tooling.
+Built by [Liran Raphael](https://github.com/liranraphael) - open to roles in automation, AI integration, and developer tooling.
